@@ -1,0 +1,8 @@
+CREATE TABLE dbo.SalesLog
+(
+    LogId      INT IDENTITY PRIMARY KEY,
+    Id         INT NOT NULL,
+    Changes    NVARCHAR(MAX) NOT NULL,
+    CreatedAt  DATETIME2 NOT NULL DEFAULT SYSDATETIME()
+);
+GO
